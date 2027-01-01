@@ -1,0 +1,192 @@
+{
+  "item": {
+    "id": "com.yantian.lyric.zhoujielun",
+    "restype": "quick_app",
+    "name": "周杰伦歌词本",
+    "description": "离线歌词本：收录周杰伦 198 首歌曲的纯文本歌词，按 22 张专辑整理，支持全部歌词列表、分专辑浏览、歌手简介与随机一首；全程离线，不联网、无广告、无内购，不包含音乐播放与音频下载。歌词版权归原词曲作者及唱片公司所有，本应用仅供个人学习欣赏。启动时显示可选的加群提示，可直接跳过继续使用；激活码仅用于关闭启动加群提示，不影响任何内容。",
+    "preview": [
+      "preview1.png",
+      "preview2.png",
+      "preview3.png",
+      "preview4.png",
+      "preview5.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "yantian",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.1.0",
+      "versionCode": 3,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "《周杰伦歌词本》V1.1.0 更新：\n1. 收录 198 首歌词，按 22 张专辑整理，支持全部歌词 / 分专辑 / 随机一首\n2. 离线纯文本阅读，不联网、无广告、无内购\n3. 13 款机型通用单包"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
